@@ -1,0 +1,7 @@
+/* Plain, readable pages for the privacy policy and terms */
+body{margin:0;background:#1a120c;color:#f4ead8;font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:680px;margin:0 auto;padding:24px 20px 48px}
+h1{font-size:30px;margin:12px 0 4px;color:#ffc814}
+h2{font-size:20px;margin:28px 0 6px;color:#ffe08a}
+.date{margin:0 0 20px;opacity:.7}
+a{color:#7cd8ff}
